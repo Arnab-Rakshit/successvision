@@ -2,7 +2,7 @@
    CONFIG — put your WhatsApp community invite link here.
    Example: "https://chat.whatsapp.com/XXXXXXXXXXXXXXXXXXXXXX"
    ============================================================ */
-const WHATSAPP_LINK = "https://chat.whatsapp.com/J2VYpan0PRrFxW9d4kTCJr";
+const WHATSAPP_LINK = "https://chat.whatsapp.com/LgyqKDxV2UREfeoDVRSe08";
 document.addEventListener("DOMContentLoaded", () => {
   // Wire up every "Apply Now" button that should open WhatsApp
   const applyButton = document.getElementById("whatsapp-cta");
